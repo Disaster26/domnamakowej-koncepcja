@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Dom na Makowej - firany, zasłony i pościel szyte na zamówienie</title>
+<meta name="description" content="Firany, zasłony, pościel, poduszki i dekoracje świąteczne szyte na indywidualne zamówienie. Wzorniki tkanin, realizacje i wysyłka kurierem DPD.">
+<meta name="theme-color" content="#2A1E17">
+<link rel="preload" href="fonts/lora-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-kokarda-biala-960.webp" imagesrcset="img/hero-kokarda-biala-640.webp 640w, img/hero-kokarda-biala-960.webp 960w, img/hero-kokarda-biala-1280.webp 1280w, img/hero-kokarda-biala-1800.webp 1800w" imagesizes="(max-width:760px) 170vw, 50vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Lora";font-weight:400 700;font-display:swap;src:url(fonts/lora-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Lora";font-weight:400 700;font-display:swap;src:url(fonts/lora-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:Jost;font-weight:300 700;font-display:swap;src:url(fonts/jost-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2026,U+20AC}
+@font-face{font-family:Jost;font-weight:300 700;font-display:swap;src:url(fonts/jost-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--esp:#2A1E17;--esp2:#3F2211;--taupe:#866B59;--zloto:#B08A3E;--zloto-j:#D4B26A;--txt:#1F1B19;--szary:#5E5753;--tlo2:#F1F1F3;--linia:#E3E1E2;--w:min(1240px,calc(100% - 40px))}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--txt);font:17px/1.6 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:500;line-height:1.15;margin:0}
+h2{font-size:clamp(28px,3.4vw,44px)}
+.wrap{width:var(--w);margin:0 auto}
+.btn{font:inherit;font-weight:500;display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;background:var(--esp2);color:#fff;text-decoration:none;font-weight:500;letter-spacing:.02em;border-radius:2px;transition:background .2s}
+.btn:hover{background:#5a3420}
+.btn-j{background:#fff;color:var(--esp2)}
+.btn-j:hover{background:#f4eee8}
+/* naglowek */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;color:#fff;transition:background .25s,color .25s,box-shadow .25s}
+.top.pelny{background:#fff;color:var(--txt);box-shadow:0 1px 0 var(--linia)}
+.top-in{width:min(1400px,calc(100% - 40px));margin:0 auto;height:76px;display:flex;align-items:center;gap:28px}
+.logo{display:block;line-height:0;color:inherit}
+.wm{width:200px;height:auto;fill:currentColor}
+.nav{display:flex;gap:24px;margin-left:auto;font-size:15px;letter-spacing:.04em}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+.nav a:hover{border-color:currentColor}
+.kosz{text-decoration:none;font-size:15px;letter-spacing:.04em;border:1px solid currentColor;padding:8px 14px;border-radius:2px;white-space:nowrap}
+.burger{display:none;margin-left:auto;background:none;border:0;color:inherit;width:44px;height:44px;padding:10px;cursor:pointer}
+.burger span{display:block;height:1.5px;background:currentColor;margin:6px 0}
+.mob{position:fixed;inset:0;z-index:60;background:#fff;color:var(--txt);padding:22px 24px;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .3s;visibility:hidden}
+.mob.otw{transform:none;visibility:visible}
+.mob-g{display:flex;justify-content:space-between;align-items:center}
+.mob .wm{width:170px}
+.zamk{background:none;border:0;font-size:34px;line-height:1;width:44px;height:44px;cursor:pointer;color:var(--txt)}
+.mob nav{display:flex;flex-direction:column;margin-top:28px}
+.mob nav a{font-family:Lora,serif;font-size:24px;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--linia)}
+.mob .btn{margin-top:auto}
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;overflow:hidden;background:#3a302a}
+.panele{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:#efe9e3}
+.panele img{width:100%;height:100%;object-fit:cover}
+.panele img.p1{object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,10,.5) 0,rgba(20,14,10,0) 20%,rgba(20,14,10,0) 34%,rgba(20,14,10,.5) 58%,rgba(20,14,10,.84) 100%),linear-gradient(90deg,rgba(20,14,10,.42) 0,rgba(20,14,10,0) 62%)}
+.hero-in{position:relative;z-index:2;width:min(1400px,calc(100% - 40px));margin:0 auto;padding:0 0 clamp(36px,7vh,80px)}
+.hero h1{font-size:clamp(32px,4.1vw,62px);max-width:15em;text-shadow:0 1px 18px rgba(0,0,0,.25)}
+.hero p{font-size:clamp(17px,1.35vw,20px);max-width:36em;margin:18px 0 30px;color:#f6f1ec}
+.hero-dol{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+.hero-dol span{font-size:15px;color:#efe7df}
+/* sekcje */
+section{padding:clamp(64px,9vw,120px) 0}
+.szary{background:var(--tlo2)}
+.glowa{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:36px}
+.glowa p{margin:12px 0 0;color:var(--szary);max-width:34em}
+.strz{display:flex;gap:10px;flex:none}
+.strz button{width:48px;height:48px;border:1px solid currentColor;background:none;color:inherit;border-radius:50%;cursor:pointer;font-size:20px;line-height:1}
+.strz button:disabled{opacity:.3;cursor:default}
+.tor{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;padding-bottom:4px}
+.tor::-webkit-scrollbar{display:none}
+.tor.ciag{cursor:grabbing;scroll-snap-type:none}
+.tor > *{scroll-snap-align:start;flex:none}
+.tor img{-webkit-user-drag:none;user-select:none}
+/* kategorie - luk jak lustro z logo */
+.kat{width:280px;text-decoration:none;display:flex;flex-direction:column}
+.luk{display:block;aspect-ratio:3/4.2;border-radius:999px 999px 0 0;overflow:hidden;background:#e9e6e4}
+.luk img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.kat:hover .luk img{transform:scale(1.04)}
+.kat-n{font-family:Lora,serif;font-size:22px;margin-top:16px}
+.kat-o{color:var(--szary);font-size:15px}
+/* swieta - ciemna */
+.ciemna{background:var(--esp);color:#F3EEE9}
+.ciemna .glowa p{color:#cdbfb3}
+.sw{width:300px}
+.sw-f{aspect-ratio:4/5;overflow:hidden;background:#3a2c23}
+.sw-f img{width:100%;height:100%;object-fit:cover}
+.sw h3{font-size:20px;margin-top:16px}
+.cena{margin:6px 0 0;font-weight:500;font-size:18px}
+.ciemna .cena{color:var(--zloto-j)}
+.ciemna .btn{background:var(--zloto);color:#1d140e}
+.ciemna .btn:hover{background:var(--zloto-j)}
+.sw-dol{margin-top:40px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.sw-dol span{color:#cdbfb3}
+/* szyte na wymiar */
+.wym{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
+.wym-f{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:end}
+.wym-f img{width:100%;aspect-ratio:3/4.4;object-fit:cover}
+.wym-f img:first-child{border-radius:999px 999px 0 0}
+.wym-f img:last-child{aspect-ratio:3/3.6}
+.wym h2{margin-bottom:20px}
+.wym ol{margin:24px 0 32px;padding:0;list-style:none;border-top:1px solid var(--linia)}
+.wym li{padding:16px 0;border-bottom:1px solid var(--linia)}
+.wym li b{font-weight:500;display:block;font-size:18px}
+.wym li span{color:var(--szary)}
+/* produkty */
+.siatka{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 24px}
+.pr-f{aspect-ratio:4/5;overflow:hidden;background:#eceaea}
+.pr-f img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pr:hover .pr-f img{transform:scale(1.04)}
+.pr-k{margin:14px 0 2px;font-size:14px;color:var(--szary);letter-spacing:.03em}
+.pr h3{font-size:19px}
+/* realizacje */
+.re{width:340px;margin:0}
+.re img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.re figcaption{margin-top:12px;color:var(--szary);font-size:15px}
+/* o nas */
+.onas{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(32px,7vw,110px);align-items:center}
+.onas-f img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 0 0}
+.onas p{color:#3d3733;margin:18px 0 0}
+.onas .btn{margin-top:30px}
+/* kontakt */
+.kont{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,6vw,90px)}
+.kont p{color:var(--szary)}
+.kont-d{margin-top:26px;display:grid;gap:14px}
+.kont-d a{font-size:20px;text-decoration:none;border-bottom:1px solid var(--taupe);justify-self:start}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;color:var(--szary)}
+label.cala{grid-column:1/-1}
+input,textarea{font:inherit;font-size:16px;padding:13px 14px;border:1px solid #cfcbca;background:#fff;border-radius:2px;color:var(--txt);width:100%}
+textarea{min-height:120px;resize:vertical}
+form .btn{grid-column:1/-1;justify-self:start;border:0;cursor:pointer}
+.info{grid-column:1/-1;font-size:14px;color:var(--szary);margin:0}
+/* stopka */
+.stopka{background:#1E1712;color:#cbbfb5;padding:64px 0 28px;font-size:15px}
+.st-g{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px}
+.stopka .wm{width:190px;color:#fff}
+.stopka h4{margin:0 0 12px;color:#fff;font-weight:500;font-size:15px;letter-spacing:.06em}
+.stopka ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:#fff}
+.st-d{margin-top:48px;padding-top:22px;border-top:1px solid #3a2f28;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (max-width:1180px){.nav{gap:16px;font-size:14px}.wm{width:170px}}
+@media (max-width:1020px){.nav,.kosz{display:none}.burger{display:block}.siatka{grid-template-columns:repeat(2,minmax(0,1fr))}.st-g{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){
+body{font-size:16px}
+.top-in{height:62px;width:calc(100% - 32px)}
+.wm{width:150px}
+.wrap{width:calc(100% - 32px)}
+.panele{grid-template-columns:1fr}
+.panele img:not(.p1){display:none}
+.panele img.p1{object-position:50% 30%}
+.hero-in{width:calc(100% - 32px);padding-bottom:28px}
+.hero h1{font-size:clamp(28px,8.4vw,36px)}
+.hero p{margin:14px 0 24px;font-size:16px}
+.hero .btn{width:100%}
+.hero-dol span{font-size:14px}
+.glowa{margin-bottom:24px}
+.strz{display:none}
+.tor{gap:14px;margin-right:-16px;padding-right:16px}
+.kat{width:62vw}
+.sw{width:70vw}
+.re{width:72vw}
+.siatka{gap:28px 14px}
+.pr h3{font-size:16px}
+.cena{font-size:16px}
+.wym,.onas,.kont{grid-template-columns:1fr}
+.onas-f{max-width:420px}
+form{grid-template-columns:1fr}
+.st-g{gap:28px 20px}
+.st-g > div:first-child{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="wm" viewBox="-30 350 11180 2400"><path d="M1115 561Q1104 577 1079 614Q1054 651 1021 702Q988 753 950 815Q911 877 872 943Q834 1009 798 1076Q761 1144 733 1206Q689 1302 660 1378Q632 1453 616 1512Q599 1571 592 1614Q586 1658 586 1689Q586 1746 604 1768Q621 1790 651 1790Q682 1790 710 1774Q739 1758 766 1733Q792 1708 816 1676Q839 1644 860 1612Q880 1580 897 1551Q914 1522 927 1502L963 1530Q952 1548 936 1578Q919 1607 898 1642Q877 1677 850 1712Q823 1748 790 1777Q758 1806 718 1824Q679 1843 633 1843Q611 1843 586 1837Q562 1831 541 1816Q520 1801 504 1774Q488 1748 483 1707Q408 1788 337 1830Q266 1871 203 1871Q171 1871 132 1860Q94 1849 60 1822Q26 1795 3 1750Q-20 1706 -20 1640Q-20 1566 3 1499Q26 1432 65 1374Q104 1317 154 1270Q205 1224 260 1192Q315 1159 370 1141Q426 1123 475 1123Q540 1123 577 1139Q614 1155 633 1171Q647 1143 671 1100Q695 1056 727 1002Q759 949 798 888Q837 828 881 766Q925 705 974 645Q1022 585 1072 533ZM482 1632Q487 1558 516 1458Q546 1357 607 1226Q593 1205 568 1194Q542 1182 510 1182Q461 1182 410 1202Q360 1222 314 1256Q267 1290 226 1336Q185 1383 154 1436Q124 1489 106 1546Q89 1604 89 1660Q89 1735 120 1777Q152 1819 205 1819Q230 1819 260 1809Q290 1799 326 1776Q361 1754 400 1718Q439 1683 482 1632ZM1491 1603Q1495 1604 1499 1604Q1503 1604 1508 1604Q1536 1604 1559 1598Q1582 1593 1602 1581Q1621 1569 1639 1550Q1657 1530 1674 1502L1710 1530Q1662 1598 1611 1625Q1560 1652 1503 1652Q1482 1652 1466 1648Q1423 1720 1374 1770Q1325 1821 1274 1853Q1223 1885 1173 1900Q1123 1914 1080 1914Q1036 1914 998 1898Q961 1883 934 1854Q907 1825 892 1785Q877 1745 877 1695Q877 1645 893 1593Q909 1541 936 1490Q964 1439 1001 1392Q1038 1344 1081 1303Q1124 1262 1170 1229Q1216 1196 1262 1175L1294 1217Q1241 1255 1186 1313Q1132 1371 1088 1440Q1043 1509 1014 1584Q986 1658 986 1728Q986 1791 1014 1826Q1042 1860 1099 1860Q1143 1860 1186 1842Q1229 1824 1270 1793Q1311 1762 1349 1720Q1387 1677 1421 1629Q1392 1612 1370 1584Q1348 1555 1333 1518Q1318 1482 1310 1440Q1303 1398 1303 1354Q1303 1310 1314 1271Q1325 1232 1344 1202Q1364 1173 1390 1156Q1416 1139 1447 1139Q1475 1139 1497 1154Q1519 1168 1534 1194Q1549 1219 1557 1254Q1565 1289 1565 1329Q1565 1359 1560 1395Q1555 1431 1546 1468Q1536 1504 1522 1540Q1509 1575 1491 1603ZM1355 1354Q1355 1383 1360 1417Q1365 1451 1376 1483Q1387 1515 1404 1542Q1421 1570 1446 1586Q1464 1551 1476 1514Q1489 1478 1498 1444Q1506 1410 1510 1380Q1513 1351 1513 1329Q1513 1299 1508 1274Q1503 1249 1494 1230Q1486 1212 1474 1202Q1461 1191 1446 1191Q1426 1191 1409 1204Q1392 1218 1380 1240Q1368 1263 1362 1292Q1355 1322 1355 1354ZM2506 1331Q2535 1297 2566 1268Q2597 1239 2628 1218Q2659 1197 2690 1186Q2720 1174 2748 1174Q2770 1174 2792 1182Q2813 1189 2830 1204Q2847 1220 2857 1244Q2867 1268 2867 1301Q2867 1349 2854 1396Q2841 1442 2821 1486Q2801 1530 2778 1571Q2756 1612 2736 1650Q2716 1687 2703 1720Q2690 1754 2690 1782Q2690 1804 2702 1814Q2713 1823 2726 1823Q2752 1823 2788 1793Q2823 1763 2862 1716Q2901 1669 2940 1612Q2980 1556 3016 1502L3052 1530Q3039 1551 3018 1586Q2998 1620 2971 1660Q2944 1699 2912 1740Q2880 1780 2844 1812Q2809 1845 2771 1866Q2733 1886 2695 1886Q2674 1886 2654 1880Q2635 1874 2620 1860Q2605 1847 2596 1825Q2587 1803 2587 1771Q2587 1727 2602 1685Q2617 1643 2640 1602Q2663 1561 2690 1520Q2716 1480 2739 1440Q2762 1400 2777 1360Q2792 1319 2792 1277Q2792 1256 2784 1244Q2776 1231 2754 1231Q2719 1231 2680 1260Q2641 1288 2599 1336Q2557 1384 2513 1448Q2469 1511 2426 1582Q2382 1652 2340 1724Q2297 1797 2258 1864L2174 1820Q2227 1711 2274 1625Q2320 1539 2355 1470Q2390 1400 2410 1342Q2430 1285 2430 1234Q2430 1224 2428 1214Q2426 1203 2420 1195Q2414 1187 2404 1182Q2395 1176 2380 1176Q2346 1176 2311 1208Q2276 1239 2237 1294Q2198 1348 2154 1420Q2109 1493 2058 1574Q2006 1655 1946 1740Q1886 1826 1815 1906L1746 1860Q1778 1812 1814 1758Q1849 1705 1884 1650Q1918 1595 1950 1540Q1981 1486 2005 1437Q2029 1388 2043 1347Q2057 1306 2057 1277Q2057 1243 2040 1228Q2023 1213 1996 1213Q1964 1213 1934 1236Q1903 1259 1870 1301Q1836 1343 1798 1402Q1759 1460 1710 1530L1674 1502Q1727 1418 1770 1354Q1812 1290 1850 1247Q1888 1204 1926 1182Q1963 1160 2007 1160Q2020 1160 2040 1165Q2061 1170 2081 1183Q2101 1196 2116 1219Q2132 1242 2135 1278Q2191 1206 2252 1163Q2313 1120 2367 1120Q2406 1120 2433 1136Q2460 1151 2476 1176Q2493 1201 2500 1232Q2508 1264 2508 1296Q2508 1304 2508 1313Q2507 1322 2506 1331ZM3851 1356Q3851 1399 3836 1444Q3821 1488 3798 1532Q3775 1577 3749 1620Q3723 1663 3700 1703Q3677 1743 3662 1780Q3647 1816 3647 1846Q3647 1869 3657 1877Q3667 1885 3679 1885Q3717 1885 3764 1848Q3811 1810 3860 1753Q3908 1696 3956 1629Q4004 1562 4043 1502L4079 1530Q4071 1542 4050 1578Q4029 1613 3998 1658Q3967 1704 3928 1754Q3890 1803 3846 1844Q3802 1886 3756 1913Q3709 1940 3662 1940Q3635 1940 3613 1931Q3591 1922 3576 1906Q3560 1890 3551 1868Q3542 1847 3542 1823Q3542 1784 3560 1738Q3577 1693 3603 1645Q3629 1597 3660 1548Q3691 1500 3717 1456Q3743 1412 3760 1374Q3778 1337 3778 1310Q3778 1279 3762 1258Q3745 1237 3715 1237Q3683 1237 3641 1264Q3599 1290 3547 1341Q3495 1392 3434 1466Q3372 1541 3300 1636Q3259 1691 3220 1742Q3203 1764 3186 1787Q3169 1810 3152 1832Q3135 1855 3120 1876Q3105 1896 3093 1911L3005 1875L3122 1714Q3147 1680 3173 1641Q3199 1602 3224 1560Q3250 1519 3273 1477Q3296 1435 3316 1395Q3345 1335 3356 1296Q3367 1256 3367 1232Q3367 1205 3357 1196Q3347 1188 3329 1188Q3310 1188 3286 1208Q3261 1227 3235 1258Q3209 1288 3182 1326Q3156 1365 3132 1403Q3108 1441 3087 1475Q3066 1509 3052 1530L3016 1502Q3067 1422 3108 1356Q3150 1289 3188 1241Q3227 1193 3264 1166Q3300 1140 3341 1140Q3363 1140 3384 1149Q3404 1158 3420 1176Q3435 1193 3444 1218Q3453 1243 3453 1276Q3453 1302 3447 1330Q3491 1287 3529 1259Q3567 1231 3599 1214Q3631 1198 3658 1191Q3685 1184 3707 1184Q3726 1184 3751 1191Q3776 1198 3798 1217Q3820 1236 3836 1270Q3851 1303 3851 1356ZM4838 1210Q4825 1236 4802 1278Q4778 1320 4751 1370Q4724 1421 4696 1476Q4669 1531 4646 1584Q4624 1636 4610 1682Q4595 1729 4595 1761Q4595 1793 4608 1802Q4620 1812 4640 1812Q4669 1812 4700 1795Q4730 1778 4760 1751Q4789 1724 4817 1690Q4845 1656 4870 1622Q4894 1587 4914 1556Q4934 1524 4948 1502L4984 1530Q4967 1562 4944 1599Q4921 1636 4894 1674Q4866 1711 4834 1746Q4802 1781 4766 1808Q4731 1835 4692 1851Q4653 1867 4612 1867Q4552 1867 4524 1831Q4496 1795 4496 1738Q4496 1734 4496 1720Q4497 1707 4499 1699Q4449 1762 4404 1803Q4358 1844 4316 1868Q4273 1892 4234 1902Q4194 1911 4158 1911Q4120 1911 4086 1898Q4053 1886 4028 1862Q4002 1838 3988 1803Q3973 1768 3973 1722Q3973 1665 3998 1592Q4024 1518 4089 1433Q4144 1360 4204 1310Q4263 1260 4320 1230Q4378 1199 4430 1186Q4482 1173 4523 1173Q4615 1173 4662 1204Q4709 1234 4719 1297Q4739 1272 4761 1247Q4783 1222 4806 1196ZM4531 1590Q4544 1569 4563 1536Q4582 1504 4603 1470Q4624 1435 4644 1403Q4664 1371 4679 1349Q4679 1340 4676 1320Q4674 1300 4663 1280Q4652 1259 4628 1244Q4604 1229 4561 1229Q4530 1229 4492 1238Q4453 1248 4410 1270Q4366 1293 4320 1330Q4274 1367 4228 1422Q4159 1505 4122 1588Q4084 1672 4084 1739Q4084 1796 4110 1827Q4136 1858 4184 1858Q4239 1858 4287 1834Q4335 1809 4377 1770Q4419 1731 4457 1684Q4495 1636 4531 1590ZM5780 1331Q5809 1297 5840 1268Q5871 1239 5902 1218Q5933 1197 5964 1186Q5994 1174 6022 1174Q6044 1174 6066 1182Q6087 1189 6104 1204Q6121 1220 6131 1244Q6141 1268 6141 1301Q6141 1349 6128 1396Q6115 1442 6095 1486Q6075 1530 6052 1571Q6030 1612 6010 1650Q5990 1687 5977 1720Q5964 1754 5964 1782Q5964 1804 5976 1814Q5987 1823 6000 1823Q6026 1823 6062 1793Q6097 1763 6136 1716Q6175 1669 6214 1612Q6254 1556 6290 1502L6326 1530Q6313 1551 6292 1586Q6272 1620 6245 1660Q6218 1699 6186 1740Q6154 1780 6118 1812Q6083 1845 6045 1866Q6007 1886 5969 1886Q5948 1886 5928 1880Q5909 1874 5894 1860Q5879 1847 5870 1825Q5861 1803 5861 1771Q5861 1727 5876 1685Q5891 1643 5914 1602Q5937 1561 5964 1520Q5990 1480 6013 1440Q6036 1400 6051 1360Q6066 1319 6066 1277Q6066 1256 6058 1244Q6050 1231 6028 1231Q5993 1231 5954 1260Q5915 1288 5873 1336Q5831 1384 5787 1448Q5743 1511 5700 1582Q5656 1652 5614 1724Q5571 1797 5532 1864L5448 1820Q5501 1711 5548 1625Q5594 1539 5629 1470Q5664 1400 5684 1342Q5704 1285 5704 1234Q5704 1224 5702 1214Q5700 1203 5694 1195Q5688 1187 5678 1182Q5669 1176 5654 1176Q5620 1176 5585 1208Q5550 1239 5511 1294Q5472 1348 5428 1420Q5383 1493 5332 1574Q5280 1655 5220 1740Q5160 1826 5089 1906L5020 1860Q5052 1812 5088 1758Q5123 1705 5158 1650Q5192 1595 5224 1540Q5255 1486 5279 1437Q5303 1388 5317 1347Q5331 1306 5331 1277Q5331 1243 5314 1228Q5297 1213 5270 1213Q5238 1213 5208 1236Q5177 1259 5144 1301Q5110 1343 5072 1402Q5033 1460 4984 1530L4948 1502Q5001 1418 5044 1354Q5086 1290 5124 1247Q5162 1204 5200 1182Q5237 1160 5281 1160Q5294 1160 5314 1165Q5335 1170 5355 1183Q5375 1196 5390 1219Q5406 1242 5409 1278Q5465 1206 5526 1163Q5587 1120 5641 1120Q5680 1120 5707 1136Q5734 1151 5750 1176Q5767 1201 5774 1232Q5782 1264 5782 1296Q5782 1304 5782 1313Q5781 1322 5780 1331ZM7085 1210Q7072 1236 7048 1278Q7025 1320 6998 1370Q6971 1421 6944 1476Q6916 1531 6894 1584Q6871 1636 6856 1682Q6842 1729 6842 1761Q6842 1793 6854 1802Q6867 1812 6887 1812Q6916 1812 6946 1795Q6977 1778 7006 1751Q7036 1724 7064 1690Q7092 1656 7116 1622Q7141 1587 7161 1556Q7181 1524 7195 1502L7231 1530Q7214 1562 7191 1599Q7168 1636 7140 1674Q7113 1711 7081 1746Q7049 1781 7014 1808Q6978 1835 6939 1851Q6900 1867 6859 1867Q6799 1867 6771 1831Q6743 1795 6743 1738Q6743 1734 6744 1720Q6744 1707 6746 1699Q6696 1762 6650 1803Q6605 1844 6562 1868Q6520 1892 6480 1902Q6441 1911 6405 1911Q6367 1911 6334 1898Q6300 1886 6274 1862Q6249 1838 6234 1803Q6220 1768 6220 1722Q6220 1665 6246 1592Q6271 1518 6336 1433Q6391 1360 6450 1310Q6510 1260 6568 1230Q6625 1199 6677 1186Q6729 1173 6770 1173Q6862 1173 6909 1204Q6956 1234 6966 1297Q6986 1272 7008 1247Q7030 1222 7053 1196ZM6778 1590Q6791 1569 6810 1536Q6829 1504 6850 1470Q6871 1435 6891 1403Q6911 1371 6926 1349Q6926 1340 6924 1320Q6921 1300 6910 1280Q6899 1259 6875 1244Q6851 1229 6808 1229Q6777 1229 6738 1238Q6700 1248 6656 1270Q6613 1293 6567 1330Q6521 1367 6475 1422Q6406 1505 6368 1588Q6331 1672 6331 1739Q6331 1796 6357 1827Q6383 1858 6431 1858Q6486 1858 6534 1834Q6582 1809 6624 1770Q6666 1731 6704 1684Q6742 1636 6778 1590ZM7315 1524Q7367 1452 7426 1386Q7484 1319 7544 1268Q7604 1216 7665 1185Q7726 1154 7784 1154Q7820 1154 7843 1165Q7866 1176 7880 1193Q7893 1210 7898 1232Q7904 1253 7904 1274Q7904 1304 7892 1339Q7881 1374 7858 1410Q7834 1445 7798 1478Q7762 1510 7712 1536Q7723 1562 7723 1599Q7723 1622 7717 1646Q7711 1669 7704 1692Q7697 1715 7691 1738Q7685 1762 7685 1786Q7685 1798 7686 1809Q7688 1820 7692 1829Q7697 1838 7706 1844Q7716 1849 7733 1849Q7753 1849 7779 1832Q7805 1816 7834 1789Q7863 1762 7894 1726Q7924 1691 7953 1652Q7982 1613 8009 1574Q8036 1536 8058 1502L8095 1530Q8044 1606 7996 1675Q7947 1744 7898 1796Q7850 1848 7800 1879Q7750 1910 7697 1910Q7676 1910 7654 1904Q7631 1898 7612 1884Q7594 1871 7582 1849Q7570 1827 7570 1795Q7570 1757 7589 1706Q7606 1658 7614 1626Q7622 1593 7623 1571Q7602 1576 7578 1580Q7555 1584 7534 1584Q7523 1584 7510 1582Q7497 1579 7486 1573Q7475 1567 7468 1558Q7460 1548 7460 1533Q7460 1518 7470 1504Q7479 1491 7496 1480Q7512 1470 7535 1464Q7558 1458 7586 1458Q7638 1458 7675 1486Q7711 1458 7734 1425Q7758 1392 7771 1361Q7784 1330 7789 1306Q7794 1281 7794 1269Q7794 1236 7782 1224Q7770 1211 7753 1211Q7721 1211 7682 1232Q7642 1253 7600 1289Q7557 1325 7512 1372Q7468 1419 7426 1471Q7383 1523 7344 1576Q7304 1629 7271 1676Q7241 1726 7218 1769Q7194 1812 7178 1843Q7162 1874 7153 1890Q7144 1906 7143 1901L7044 1875Q7162 1606 7283 1337Q7404 1068 7538 793Q7558 753 7584 706Q7609 658 7638 610Q7668 563 7702 518Q7735 473 7770 438Q7806 404 7843 384Q7880 363 7917 363Q7956 363 7980 385Q8005 407 8005 455Q8005 521 7970 616Q7934 710 7864 816Q7794 922 7690 1030Q7585 1139 7446 1232ZM7490 1136Q7611 1042 7698 942Q7786 843 7842 751Q7899 659 7926 580Q7952 502 7952 449Q7952 434 7944 425Q7936 416 7919 416Q7882 416 7843 452Q7804 489 7754 573Q7705 657 7641 795Q7577 933 7490 1136ZM7618 1526Q7613 1515 7602 1506Q7590 1498 7576 1498Q7547 1498 7525 1510Q7503 1522 7503 1533Q7503 1541 7512 1544Q7522 1546 7530 1546Q7556 1546 7578 1540Q7600 1534 7618 1526ZM8622 1603Q8626 1604 8630 1604Q8634 1604 8639 1604Q8667 1604 8690 1598Q8713 1593 8732 1581Q8752 1569 8770 1550Q8788 1530 8805 1502L8841 1530Q8793 1598 8742 1625Q8691 1652 8634 1652Q8613 1652 8597 1648Q8554 1720 8505 1770Q8456 1821 8405 1853Q8354 1885 8304 1900Q8254 1914 8211 1914Q8167 1914 8130 1898Q8092 1883 8065 1854Q8038 1825 8023 1785Q8008 1745 8008 1695Q8008 1645 8024 1593Q8040 1541 8068 1490Q8095 1439 8132 1392Q8169 1344 8212 1303Q8255 1262 8301 1229Q8347 1196 8393 1175L8425 1217Q8372 1255 8318 1313Q8263 1371 8218 1440Q8174 1509 8146 1584Q8117 1658 8117 1728Q8117 1791 8145 1826Q8173 1860 8230 1860Q8274 1860 8317 1842Q8360 1824 8401 1793Q8442 1762 8480 1720Q8518 1677 8552 1629Q8523 1612 8501 1584Q8479 1555 8464 1518Q8449 1482 8442 1440Q8434 1398 8434 1354Q8434 1310 8445 1271Q8456 1232 8476 1202Q8495 1173 8521 1156Q8547 1139 8578 1139Q8606 1139 8628 1154Q8650 1168 8665 1194Q8680 1219 8688 1254Q8696 1289 8696 1329Q8696 1359 8691 1395Q8686 1431 8676 1468Q8667 1504 8654 1540Q8640 1575 8622 1603ZM8486 1354Q8486 1383 8491 1417Q8496 1451 8507 1483Q8518 1515 8535 1542Q8552 1570 8577 1586Q8595 1551 8608 1514Q8620 1478 8628 1444Q8637 1410 8640 1380Q8644 1351 8644 1329Q8644 1299 8639 1274Q8634 1249 8626 1230Q8617 1212 8604 1202Q8592 1191 8577 1191Q8557 1191 8540 1204Q8523 1218 8511 1240Q8499 1263 8492 1292Q8486 1322 8486 1354ZM9082 1210Q9025 1297 8985 1376Q8945 1454 8919 1521Q8893 1588 8881 1643Q8869 1698 8869 1738Q8869 1830 8922 1830Q8954 1830 8996 1798Q9037 1766 9080 1713Q9123 1660 9164 1591Q9205 1522 9236 1448L9237 1449Q9266 1377 9300 1308Q9335 1239 9371 1182L9416 1210Q9399 1257 9375 1324Q9351 1391 9330 1464Q9308 1538 9292 1611Q9277 1684 9277 1743Q9277 1760 9278 1776Q9280 1791 9284 1803Q9288 1815 9296 1822Q9304 1829 9316 1829Q9350 1829 9394 1799Q9437 1769 9480 1722Q9524 1674 9564 1616Q9603 1559 9630 1505Q9590 1431 9590 1337Q9590 1285 9600 1249Q9609 1213 9623 1190Q9637 1168 9654 1158Q9671 1149 9685 1149Q9711 1149 9730 1175Q9750 1201 9750 1268Q9750 1316 9733 1378Q9716 1439 9686 1505Q9704 1531 9730 1547Q9756 1563 9791 1564L9782 1612Q9746 1610 9716 1594Q9686 1579 9663 1553Q9630 1616 9586 1676Q9543 1735 9494 1781Q9444 1827 9390 1855Q9336 1883 9281 1883Q9258 1883 9238 1874Q9217 1865 9201 1847Q9185 1829 9176 1801Q9167 1773 9167 1735Q9167 1721 9168 1705Q9169 1689 9172 1672Q9143 1717 9112 1756Q9082 1795 9050 1823Q9018 1851 8984 1867Q8949 1883 8913 1883Q8874 1883 8846 1870Q8818 1856 8800 1832Q8782 1807 8774 1774Q8765 1741 8765 1702Q8765 1633 8788 1561Q8810 1489 8848 1420Q8886 1351 8936 1290Q8985 1229 9039 1182ZM9658 1444Q9677 1399 9687 1353Q9697 1307 9697 1263Q9697 1230 9692 1216Q9687 1202 9684 1200Q9683 1200 9676 1206Q9670 1211 9662 1226Q9654 1241 9648 1268Q9641 1294 9641 1336Q9641 1365 9646 1393Q9650 1421 9658 1444ZM9892 1647Q9890 1659 9889 1671Q9888 1683 9888 1695Q9888 1731 9898 1764Q9909 1796 9930 1820Q9950 1845 9980 1859Q10011 1873 10050 1873Q10181 1873 10303 1784Q10425 1695 10546 1502L10580 1532Q10514 1642 10446 1718Q10378 1793 10310 1840Q10243 1887 10178 1908Q10113 1929 10054 1929Q10011 1929 9963 1917Q9915 1905 9874 1877Q9834 1849 9808 1802Q9781 1755 9781 1685Q9781 1610 9806 1540Q9832 1471 9873 1411Q9914 1351 9967 1302Q10020 1252 10074 1217Q10129 1182 10181 1162Q10233 1143 10273 1143Q10299 1143 10326 1151Q10353 1159 10374 1176Q10396 1193 10410 1221Q10423 1249 10423 1288Q10423 1341 10398 1388Q10374 1434 10333 1474Q10292 1513 10238 1544Q10184 1576 10125 1598Q10066 1620 10006 1633Q9946 1646 9892 1647ZM9900 1604Q9967 1597 10026 1576Q10085 1555 10134 1524Q10183 1494 10222 1458Q10260 1422 10286 1385Q10312 1348 10326 1314Q10340 1280 10340 1253Q10340 1226 10326 1210Q10311 1194 10291 1194Q10247 1194 10192 1226Q10137 1257 10082 1312Q10027 1368 9978 1443Q9930 1518 9900 1604ZM10972 1213Q10933 1284 10891 1368Q10849 1453 10806 1544Q10764 1635 10722 1729Q10679 1823 10638 1913Q10732 1861 10804 1809Q10875 1757 10929 1706Q10983 1654 11023 1603Q11063 1552 11095 1502L11131 1530Q11086 1598 11034 1658Q10983 1719 10919 1776Q10855 1833 10776 1889Q10696 1945 10597 2004Q10561 2083 10528 2152Q10495 2222 10466 2278Q10416 2373 10356 2456Q10296 2539 10234 2600Q10171 2662 10110 2698Q10049 2733 9997 2733Q9976 2733 9956 2726Q9937 2719 9921 2705Q9905 2691 9896 2668Q9886 2646 9886 2614Q9886 2530 9926 2448Q9967 2366 10044 2288Q10120 2209 10232 2134Q10343 2060 10485 1992Q10518 1924 10546 1865Q10574 1806 10603 1749Q10632 1692 10664 1634Q10695 1577 10734 1511Q10774 1445 10824 1368Q10873 1291 10938 1196ZM10000 2680Q10052 2680 10102 2638Q10153 2596 10206 2519Q10258 2442 10314 2334Q10371 2227 10435 2096L10392 2119Q10288 2175 10204 2244Q10121 2312 10063 2381Q10005 2450 9974 2513Q9943 2576 9943 2619Q9943 2645 9956 2662Q9970 2680 10000 2680ZM11111 1040Q11091 1069 11067 1088Q11043 1107 11022 1107Q11005 1107 10996 1094Q10987 1082 10987 1065Q10987 1049 10994 1027Q11001 1005 11014 985Q11026 965 11043 951Q11060 937 11079 937Q11101 937 11116 953Q11130 969 11130 987Q11130 1012 11111 1040Z"/></symbol></defs></svg>
+
+<header class="top" id="top">
+<div class="top-in">
+<a class="logo" href="#" aria-label="Dom na Makowej - strona główna"><svg class="wm" viewBox="-30 350 11180 2400" role="img" aria-label="domnamakowej"><use href="#wm"/></svg></a>
+<nav class="nav" aria-label="Menu">
+<a href="#kategorie">Firany</a>
+<a href="#kategorie">Zasłony</a>
+<a href="#bestsellery">Pościel</a>
+<a href="#swieta">Święta</a>
+<a href="#na-wymiar">Na wymiar</a>
+<a href="#realizacje">Realizacje</a>
+<a href="#o-nas">O nas</a>
+<a href="#kontakt">Kontakt</a>
+</nav>
+<a class="kosz" href="#kontakt">Koszyk (0)</a>
+<button class="burger" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mob"><span></span><span></span><span></span></button>
+</div>
+</header>
+
+<div class="mob" id="mob" aria-hidden="true">
+<div class="mob-g"><svg class="wm" viewBox="-30 350 11180 2400" role="img" aria-label="domnamakowej"><use href="#wm"/></svg><button class="zamk" type="button" aria-label="Zamknij menu">&times;</button></div>
+<nav aria-label="Menu mobilne">
+<a href="#kategorie">Firany i zasłony</a>
+<a href="#bestsellery">Pościel i poduszki</a>
+<a href="#swieta">Boże Narodzenie</a>
+<a href="#na-wymiar">Szycie na wymiar</a>
+<a href="#realizacje">Realizacje</a>
+<a href="#o-nas">O nas</a>
+<a href="#kontakt">Kontakt</a>
+</nav>
+<a class="btn" href="#kontakt">Koszyk (0)</a>
+</div>
+
+<main>
+<section class="hero" aria-label="Dom na Makowej">
+<div class="panele">
+<img src="img/hero-kokarda-biala-1800.webp" srcset="img/hero-kokarda-biala-640.webp 640w, img/hero-kokarda-biala-960.webp 960w, img/hero-kokarda-biala-1280.webp 1280w, img/hero-kokarda-biala-1800.webp 1800w" sizes="(max-width:760px) 170vw, 50vw" width="640" height="853" alt="Choinka z białą kokardą, zasłony i świąteczne poduszki Dom na Makowej" class="p1" fetchpriority="high">
+<img src="img/hero-sypialnia-1200.webp" srcset="img/hero-sypialnia-640.webp 640w, img/hero-sypialnia-960.webp 960w, img/hero-sypialnia-1200.webp 1200w" sizes="(max-width:760px) 170vw, 50vw" width="640" height="853" alt="Sypialnia z zasłonami, firaną i narzutą velvet marmur ze złotem">
+<img src="img/hero-kokarda-czerwona-1280.webp" srcset="img/hero-kokarda-czerwona-640.webp 640w, img/hero-kokarda-czerwona-960.webp 960w, img/hero-kokarda-czerwona-1280.webp 1280w" sizes="(max-width:760px) 170vw, 50vw" width="640" height="853" alt="Choinka z czerwoną kokardą velvet przy oknie z firaną">
+</div>
+<div class="hero-in">
+<h1>Firany, zasłony i pościel szyte na indywidualne zamówienie</h1>
+<p>Wybierasz tkaninę ze wzornika i podajesz wymiary okna, a krawcowa szyje dla Ciebie. Do tego poduszki, kokardy i dekoracje, które znasz z naszego Instagrama.</p>
+<div class="hero-dol"><a class="btn btn-j" href="#kategorie">Zobacz kolekcje</a><span>Wysyłka kurierem DPD, bezpieczna płatność</span></div>
+</div>
+</section>
+
+<section id="kategorie">
+<div class="wrap">
+<div class="glowa"><div><h2>Kolekcje</h2><p>Od lekkich firan po zasłony blackout. Każda kolekcja ma swoje wzorniki, żeby kolor zgadzał się z Twoim wnętrzem.</p></div>
+<div class="strz"><button type="button" data-tor="t-kat" data-k="-1" aria-label="Poprzednie">&#8592;</button><button type="button" data-tor="t-kat" data-k="1" aria-label="Następne">&#8594;</button></div></div>
+<div class="tor" id="t-kat">
+<a class="kat" href="#kontakt" draggable="false">
+<span class="luk"><img src="img/kat-firany-480.webp" srcset="img/kat-firany-480.webp 480w, img/kat-firany-800.webp 800w" sizes="(max-width:760px) 62vw, 300px" width="480" height="853" alt="Firany" loading="lazy" decoding="async"></span>
+<span class="kat-n">Firany</span><span class="kat-o">batyst, etamina, woal, bambus</span></a>
+<a class="kat" href="#kontakt" draggable="false">
+<span class="luk"><img src="img/kat-firany-haft-480.webp" srcset="img/kat-firany-haft-480.webp 480w, img/kat-firany-haft-800.webp 800w" sizes="(max-width:760px) 62vw, 300px" width="480" height="640" alt="Firany z haftem" loading="lazy" decoding="async"></span>
+<span class="kat-n">Firany z haftem</span><span class="kat-o">haft na dole, cyrkonie</span></a>
+<a class="kat" href="#kontakt" draggable="false">
+<span class="luk"><img src="img/kat-krotkie-firany-480.webp" srcset="img/kat-krotkie-firany-480.webp 480w, img/kat-krotkie-firany-608.webp 608w" sizes="(max-width:760px) 62vw, 300px" width="480" height="853" alt="Krótkie firany" loading="lazy" decoding="async"></span>
+<span class="kat-n">Krótkie firany</span><span class="kat-o">do kuchni i na parapet</span></a>
+<a class="kat" href="#kontakt" draggable="false">
+<span class="luk"><img src="img/kat-zaslony-480.webp" srcset="img/kat-zaslony-480.webp 480w, img/kat-zaslony-608.webp 608w" sizes="(max-width:760px) 62vw, 300px" width="480" height="853" alt="Zasłony" loading="lazy" decoding="async"></span>
+<span class="kat-n">Zasłony</span><span class="kat-o">Milas, velvet, Efe, blackout</span></a>
+<a class="kat" href="#kontakt" draggable="false">
+<span class="luk"><img src="img/kat-tkaniny-480.webp" srcset="img/kat-tkaniny-480.webp 480w, img/kat-tkaniny-800.webp 800w" sizes="(max-width:760px) 62vw, 300px" width="480" height="853" alt="Tkaniny i wzorniki" loading="lazy" decoding="async"></span>
+<span class="kat-n">Tkaniny i wzorniki</span><span class="kat-o">velvet, Milas, Spring Linen</span></a>
+<a class="kat" href="#kontakt" draggable="false">
+<span class="luk"><img src="img/kat-posciel-480.webp" srcset="img/kat-posciel-480.webp 480w, img/kat-posciel-608.webp 608w" sizes="(max-width:760px) 62vw, 300px" width="480" height="853" alt="Pościel" loading="lazy" decoding="async"></span>
+<span class="kat-n">Pościel</span><span class="kat-o">adamaszek, marmur, falbany</span></a>
+<a class="kat" href="#kontakt" draggable="false">
+<span class="luk"><img src="img/kat-narzuty-480.webp" srcset="img/kat-narzuty-480.webp 480w, img/kat-narzuty-800.webp 800w" sizes="(max-width:760px) 62vw, 300px" width="480" height="853" alt="Narzuty" loading="lazy" decoding="async"></span>
+<span class="kat-n">Narzuty</span><span class="kat-o">velvet marmur ze złotem</span></a>
+<a class="kat" href="#kontakt" draggable="false">
+<span class="luk"><img src="img/kat-poduszki-480.webp" srcset="img/kat-poduszki-480.webp 480w, img/kat-poduszki-608.webp 608w" sizes="(max-width:760px) 62vw, 300px" width="480" height="853" alt="Poduszki i kokardy" loading="lazy" decoding="async"></span>
+<span class="kat-n">Poduszki i kokardy</span><span class="kat-o">kwiaty, zające, piłki</span></a>
+<a class="kat" href="#kontakt" draggable="false">
+<span class="luk"><img src="img/kat-swieta-480.webp" srcset="img/kat-swieta-480.webp 480w, img/kat-swieta-608.webp 608w" sizes="(max-width:760px) 62vw, 300px" width="480" height="853" alt="Boże Narodzenie" loading="lazy" decoding="async"></span>
+<span class="kat-n">Boże Narodzenie</span><span class="kat-o">choinki, laski, kokardy</span></a>
+</div>
+</div>
+</section>
+
+<section class="ciemna" id="swieta">
+<div class="wrap">
+<div class="glowa"><div><h2>Boże Narodzenie w Domu na Makowej</h2><p>Duże kokardy na choinkę, poduszki w kształcie lasek i cukierków, stojące zające. Szyte na zamówienie, w kolorach, które pasują do jasnych wnętrz.</p></div>
+<div class="strz"><button type="button" data-tor="t-sw" data-k="-1" aria-label="Poprzednie">&#8592;</button><button type="button" data-tor="t-sw" data-k="1" aria-label="Następne">&#8594;</button></div></div>
+<div class="tor" id="t-sw">
+<article class="sw">
+<div class="sw-f"><img src="img/sw-kokarda-czerwona-480.webp" srcset="img/sw-kokarda-czerwona-480.webp 480w, img/sw-kokarda-czerwona-800.webp 800w" sizes="(max-width:760px) 70vw, 320px" width="480" height="638" alt="Kokarda czerwona velvet" loading="lazy" decoding="async"></div>
+<h3>Kokarda czerwona velvet</h3><p class="cena">199 zł</p></article>
+<article class="sw">
+<div class="sw-f"><img src="img/sw-kokarda-rozowa-480.webp" srcset="img/sw-kokarda-rozowa-480.webp 480w, img/sw-kokarda-rozowa-800.webp 800w" sizes="(max-width:760px) 70vw, 320px" width="480" height="640" alt="Kokarda różowa velvet" loading="lazy" decoding="async"></div>
+<h3>Kokarda różowa velvet</h3><p class="cena">199 zł</p></article>
+<article class="sw">
+<div class="sw-f"><img src="img/sw-kokarda-zlota-480.webp" srcset="img/sw-kokarda-zlota-480.webp 480w, img/sw-kokarda-zlota-800.webp 800w" sizes="(max-width:760px) 70vw, 320px" width="480" height="638" alt="Kokarda złota" loading="lazy" decoding="async"></div>
+<h3>Kokarda złota</h3><p class="cena">239 zł</p></article>
+<article class="sw">
+<div class="sw-f"><img src="img/sw-kokarda-srebrna-480.webp" srcset="img/sw-kokarda-srebrna-480.webp 480w, img/sw-kokarda-srebrna-800.webp 800w" sizes="(max-width:760px) 70vw, 320px" width="480" height="638" alt="Kokarda srebrna" loading="lazy" decoding="async"></div>
+<h3>Kokarda srebrna</h3><p class="cena">239 zł</p></article>
+<article class="sw">
+<div class="sw-f"><img src="img/sw-cukierek-480.webp" srcset="img/sw-cukierek-480.webp 480w, img/sw-cukierek-800.webp 800w" sizes="(max-width:760px) 70vw, 320px" width="480" height="852" alt="Poduszka cukierek beżowa" loading="lazy" decoding="async"></div>
+<h3>Poduszka cukierek beżowa</h3><p class="cena">149 zł</p></article>
+<article class="sw">
+<div class="sw-f"><img src="img/sw-laska-zielona-480.webp" srcset="img/sw-laska-zielona-480.webp 480w, img/sw-laska-zielona-800.webp 800w" sizes="(max-width:760px) 70vw, 320px" width="480" height="638" alt="Poduszka laska zielona" loading="lazy" decoding="async"></div>
+<h3>Poduszka laska zielona</h3><p class="cena">150 zł</p></article>
+<article class="sw">
+<div class="sw-f"><img src="img/sw-laska-czarna-480.webp" srcset="img/sw-laska-czarna-480.webp 480w, img/sw-laska-czarna-800.webp 800w" sizes="(max-width:760px) 70vw, 320px" width="480" height="853" alt="Poduszka laska biało-czarna" loading="lazy" decoding="async"></div>
+<h3>Poduszka laska biało-czarna</h3><p class="cena">150 zł</p></article>
+<article class="sw">
+<div class="sw-f"><img src="img/sw-zajac-stojacy-480.webp" srcset="img/sw-zajac-stojacy-480.webp 480w, img/sw-zajac-stojacy-800.webp 800w" sizes="(max-width:760px) 70vw, 320px" width="480" height="464" alt="Zając stojący 130 cm, biały velvet" loading="lazy" decoding="async"></div>
+<h3>Zając stojący 130 cm, biały velvet</h3><p class="cena">319 zł</p></article>
+</div>
+<div class="sw-dol"><a class="btn" href="#kontakt">Cała kolekcja świąteczna</a><span>Każdy produkt szyty na zamówienie, czas realizacji do 10 dni.</span></div>
+</div>
+</section>
+
+<section class="szary" id="na-wymiar">
+<div class="wrap wym">
+<div class="wym-f">
+<img src="img/wymiar-wzornik-640.webp" srcset="img/wymiar-wzornik-640.webp 640w, img/wymiar-wzornik-960.webp 960w" sizes="(max-width:760px) 46vw, 300px" width="640" height="1137" alt="Wzornik tkaniny velvet blackout w kilkunastu kolorach" loading="lazy" decoding="async">
+<img src="img/wymiar-haft-640.webp" srcset="img/wymiar-haft-640.webp 640w, img/wymiar-haft-960.webp 960w" sizes="(max-width:760px) 46vw, 300px" width="640" height="1137" alt="Firana bambus z haftem na dole" loading="lazy" decoding="async">
+</div>
+<div>
+<h2>Szyjemy na wymiar Twojego okna</h2>
+<p>Gotowe zasłony rzadko pasują idealnie. U nas długość, szerokość i rodzaj upięcia ustalasz samodzielnie, a my szyjemy dokładnie pod Twoje okno.</p>
+<ol>
+<li><b>Wybierz tkaninę</b><span>Velvet, Milas, Efe, firany batyst, etamina i woal. Kolory sprawdzisz na wzorniku.</span></li>
+<li><b>Podaj wymiary i upięcie</b><span>Rodzaj upięcia wybierasz z rozpiski ze zdjęciami, długość i szerokość wpisujesz w zamówieniu.</span></li>
+<li><b>Odbierz paczkę</b><span>Zasłony szyje krawcowa na zamówienie, wysyłamy kurierem DPD. Czas realizacji do 10 dni.</span></li>
+</ol>
+<a class="btn" href="#kontakt">Zamów wzornik tkanin</a>
+</div>
+</div>
+</section>
+
+<section id="bestsellery">
+<div class="wrap">
+<div class="glowa"><div><h2>Bestsellery i nowości</h2><p>Najchętniej wybierane pościele, poduszki i dywany.</p></div></div>
+<div class="siatka">
+<article class="pr">
+<div class="pr-f"><img src="img/pr-posciel-adamaszek-480.webp" srcset="img/pr-posciel-adamaszek-480.webp 480w, img/pr-posciel-adamaszek-800.webp 800w" sizes="(max-width:760px) 46vw, (max-width:1200px) 30vw, 340px" width="480" height="853" alt="Pościel adamaszek beżowa" loading="lazy" decoding="async"></div>
+<p class="pr-k">Pościel</p><h3>Pościel adamaszek beżowa</h3><p class="cena">349 zł</p></article>
+<article class="pr">
+<div class="pr-f"><img src="img/pr-posciel-grafit-480.webp" srcset="img/pr-posciel-grafit-480.webp 480w, img/pr-posciel-grafit-800.webp 800w" sizes="(max-width:760px) 46vw, (max-width:1200px) 30vw, 340px" width="480" height="853" alt="Pościel adamaszek grafitowa" loading="lazy" decoding="async"></div>
+<p class="pr-k">Pościel</p><h3>Pościel adamaszek grafitowa</h3><p class="cena">329 zł</p></article>
+<article class="pr">
+<div class="pr-f"><img src="img/pr-posciel-marmur-480.webp" srcset="img/pr-posciel-marmur-480.webp 480w, img/pr-posciel-marmur-800.webp 800w" sizes="(max-width:760px) 46vw, (max-width:1200px) 30vw, 340px" width="480" height="640" alt="Pościel Marmur" loading="lazy" decoding="async"></div>
+<p class="pr-k">Pościel</p><h3>Pościel Marmur</h3><p class="cena">440 zł</p></article>
+<article class="pr">
+<div class="pr-f"><img src="img/pr-poduszka-kwiat-480.webp" srcset="img/pr-poduszka-kwiat-480.webp 480w, img/pr-poduszka-kwiat-800.webp 800w" sizes="(max-width:760px) 46vw, (max-width:1200px) 30vw, 340px" width="480" height="853" alt="Poduszka kwiat velvet nakrapiany" loading="lazy" decoding="async"></div>
+<p class="pr-k">Poduszki</p><h3>Poduszka kwiat velvet nakrapiany</h3><p class="cena">149 zł</p></article>
+<article class="pr">
+<div class="pr-f"><img src="img/pr-poduszka-zajac-480.webp" srcset="img/pr-poduszka-zajac-480.webp 480w, img/pr-poduszka-zajac-800.webp 800w" sizes="(max-width:760px) 46vw, (max-width:1200px) 30vw, 340px" width="480" height="853" alt="Poduszka zając" loading="lazy" decoding="async"></div>
+<p class="pr-k">Poduszki</p><h3>Poduszka zając</h3><p class="cena">150 zł</p></article>
+<article class="pr">
+<div class="pr-f"><img src="img/pr-komplet-poduszek-480.webp" srcset="img/pr-komplet-poduszek-480.webp 480w, img/pr-komplet-poduszek-800.webp 800w" sizes="(max-width:760px) 46vw, (max-width:1200px) 30vw, 340px" width="480" height="853" alt="Komplet 4 poduszek, ciemny szary" loading="lazy" decoding="async"></div>
+<p class="pr-k">Poduszki</p><h3>Komplet 4 poduszek, ciemny szary</h3><p class="cena">299 zł</p></article>
+<article class="pr">
+<div class="pr-f"><img src="img/pr-dywan-rozyczki-480.webp" srcset="img/pr-dywan-rozyczki-480.webp 480w, img/pr-dywan-rozyczki-800.webp 800w" sizes="(max-width:760px) 46vw, (max-width:1200px) 30vw, 340px" width="480" height="640" alt="Dywan Różyczki" loading="lazy" decoding="async"></div>
+<p class="pr-k">Dywany</p><h3>Dywan Różyczki</h3><p class="cena">580 zł</p></article>
+<article class="pr">
+<div class="pr-f"><img src="img/pr-dywan-kaszmir-480.webp" srcset="img/pr-dywan-kaszmir-480.webp 480w, img/pr-dywan-kaszmir-800.webp 800w" sizes="(max-width:760px) 46vw, (max-width:1200px) 30vw, 340px" width="480" height="640" alt="Dywan Kaszmir" loading="lazy" decoding="async"></div>
+<p class="pr-k">Dywany</p><h3>Dywan Kaszmir</h3><p class="cena">300 zł</p></article>
+</div>
+</div>
+</section>
+
+<section class="szary" id="realizacje">
+<div class="wrap">
+<div class="glowa"><div><h2>Realizacje</h2><p>Zasłony z naszych realizacji. Przy każdym zdjęciu nazwa tkaniny, żeby łatwo było zamówić taki sam efekt.</p></div>
+<div class="strz"><button type="button" data-tor="t-re" data-k="-1" aria-label="Poprzednie">&#8592;</button><button type="button" data-tor="t-re" data-k="1" aria-label="Następne">&#8594;</button></div></div>
+<div class="tor" id="t-re">
+<figure class="re">
+<img src="img/re-4-480.webp" srcset="img/re-4-480.webp 480w, img/re-4-810.webp 810w" sizes="(max-width:760px) 72vw, 360px" width="480" height="640" alt="Velvet szarobeżowy nakrapiany złotem" loading="lazy" decoding="async">
+<figcaption>Velvet szarobeżowy nakrapiany złotem</figcaption></figure>
+<figure class="re">
+<img src="img/re-2-480.webp" srcset="img/re-2-480.webp 480w, img/re-2-810.webp 810w" sizes="(max-width:760px) 72vw, 360px" width="480" height="640" alt="Milas czarny z cyrkoniami" loading="lazy" decoding="async">
+<figcaption>Milas czarny z cyrkoniami</figcaption></figure>
+<figure class="re">
+<img src="img/re-1-480.webp" srcset="img/re-1-480.webp 480w, img/re-1-810.webp 810w" sizes="(max-width:760px) 72vw, 360px" width="480" height="640" alt="Milas złoto beżowy" loading="lazy" decoding="async">
+<figcaption>Milas złoto beżowy</figcaption></figure>
+<figure class="re">
+<img src="img/re-5-480.webp" srcset="img/re-5-480.webp 480w, img/re-5-810.webp 810w" sizes="(max-width:760px) 72vw, 360px" width="480" height="640" alt="Milas czarny z cyrkoniami, salon" loading="lazy" decoding="async">
+<figcaption>Milas czarny z cyrkoniami, salon</figcaption></figure>
+<figure class="re">
+<img src="img/re-8-480.webp" srcset="img/re-8-480.webp 480w, img/re-8-800.webp 800w" sizes="(max-width:760px) 72vw, 360px" width="480" height="639" alt="Narzuta velvet marmur i zasłony" loading="lazy" decoding="async">
+<figcaption>Narzuta velvet marmur i zasłony</figcaption></figure>
+<figure class="re">
+<img src="img/re-6-480.webp" srcset="img/re-6-480.webp 480w, img/re-6-608.webp 608w" sizes="(max-width:760px) 72vw, 360px" width="480" height="853" alt="Milas szarobeżowy" loading="lazy" decoding="async">
+<figcaption>Milas szarobeżowy</figcaption></figure>
+<figure class="re">
+<img src="img/re-3-480.webp" srcset="img/re-3-480.webp 480w, img/re-3-608.webp 608w" sizes="(max-width:760px) 72vw, 360px" width="480" height="853" alt="Milas złoto beżowy, toaletka" loading="lazy" decoding="async">
+<figcaption>Milas złoto beżowy, toaletka</figcaption></figure>
+<figure class="re">
+<img src="img/re-7-480.webp" srcset="img/re-7-480.webp 480w, img/re-7-608.webp 608w" sizes="(max-width:760px) 72vw, 360px" width="480" height="853" alt="Milas szarobeżowy, jadalnia" loading="lazy" decoding="async">
+<figcaption>Milas szarobeżowy, jadalnia</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="o-nas">
+<div class="wrap onas">
+<div class="onas-f"><img src="img/onas2-640.webp" srcset="img/onas2-640.webp 640w, img/onas2-960.webp 960w" sizes="(max-width:760px) 90vw, 460px" width="640" height="919" alt="Zasłony velvet ciepły jasny szary w salonie z kominkiem" loading="lazy" decoding="async"></div>
+<div>
+<h2>Zaczęło się od Instagrama</h2>
+<p>Dom na Makowej to dodatki do domu, które pokazujemy na co dzień na Instagramie. Najpierw były zasłony i firany szyte przez współpracującą z nami krawcową, potem skrzaty, zające i pościel.</p>
+<p>Każdy produkt jest szyty na indywidualne zamówienie, dlatego trudno go spotkać w sieciówce. Nasz profil obserwuje ponad 630 tysięcy osób.</p>
+<a class="btn" href="https://www.instagram.com/domnamakowej" rel="noopener" target="_blank">Zobacz nas na Instagramie</a>
+</div>
+</div>
+</section>
+
+<section class="szary" id="kontakt">
+<div class="wrap kont">
+<div>
+<h2>Masz pytanie o tkaninę albo wymiar?</h2>
+<p>Napisz, jakie masz okno i jaki efekt chcesz uzyskać. Pomożemy dobrać tkaninę, długość i upięcie.</p>
+<div class="kont-d"><a href="mailto:domnamakowej@poczta.onet.pl">domnamakowej@poczta.onet.pl</a></div>
+</div>
+<form onsubmit="event.preventDefault();this.querySelector('.info').textContent='To podgląd strony, formularz zacznie wysyłać wiadomości na stronie docelowej.'">
+<label>Imię i nazwisko<input type="text" name="imie" autocomplete="name"></label>
+<label>Adres e-mail<input type="email" name="email" autocomplete="email"></label>
+<label class="cala">Telefon (opcjonalnie)<input type="tel" name="tel" autocomplete="tel"></label>
+<label class="cala">Wiadomość<textarea name="wiad" placeholder="Np. okno 240 x 260 cm, zasłony velvet ciepły beż na taśmie"></textarea></label>
+<button class="btn" type="submit">Wyślij wiadomość</button>
+<p class="info">Odpowiadamy mailowo.</p>
+</form>
+</div>
+</section>
+</main>
+
+<footer class="stopka">
+<div class="wrap">
+<div class="st-g">
+<div><svg class="wm" viewBox="-30 350 11180 2400" role="img" aria-label="domnamakowej"><use href="#wm"/></svg><p>Firany, zasłony, pościel i dekoracje szyte na indywidualne zamówienie.</p></div>
+<div><h4>Sklep</h4><ul><li><a href="#kategorie">Firany i zasłony</a></li><li><a href="#bestsellery">Pościel</a></li><li><a href="#swieta">Boże Narodzenie</a></li><li><a href="#realizacje">Realizacje</a></li></ul></div>
+<div><h4>Informacje</h4><ul><li><a href="#o-nas">O nas</a></li><li><a href="#kontakt">Dostawa i zwroty</a></li><li><a href="#kontakt">Regulamin</a></li><li><a href="#kontakt">Polityka prywatności</a></li></ul></div>
+<div><h4>Kontakt</h4><ul><li><a href="mailto:domnamakowej@poczta.onet.pl">domnamakowej@poczta.onet.pl</a></li><li><a href="https://www.instagram.com/domnamakowej" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://www.tiktok.com/@domnamakowej" rel="noopener" target="_blank">TikTok</a></li></ul></div>
+</div>
+<div class="st-d"><span>&copy; 2026 MHWORKS Magdalena Hadała</span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=domnamakowej.com&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a></div>
+</div>
+</footer>
+
+<script defer>
+(function(){
+var top=document.getElementById('top');
+function sc(){top.classList.toggle('pelny',window.scrollY>40)}
+sc();window.addEventListener('scroll',sc,{passive:true});
+var mob=document.getElementById('mob'),bur=document.querySelector('.burger');
+function m(o){mob.classList.toggle('otw',o);mob.setAttribute('aria-hidden',!o);bur.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
+bur.onclick=function(){m(true)};mob.querySelector('.zamk').onclick=function(){m(false)};
+mob.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m(false)})});
+document.querySelectorAll('.tor').forEach(function(t){
+var d=false,x0=0,s0=0,ruch=false;
+t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;d=true;ruch=false;x0=e.clientX;s0=t.scrollLeft;t.classList.add('ciag')});
+window.addEventListener('pointermove',function(e){if(!d)return;var dx=e.clientX-x0;if(Math.abs(dx)>4)ruch=true;t.scrollLeft=s0-dx});
+window.addEventListener('pointerup',function(){if(!d)return;d=false;t.classList.remove('ciag')});
+t.addEventListener('click',function(e){if(ruch){e.preventDefault();e.stopPropagation();ruch=false}},true);
+t.addEventListener('dragstart',function(e){e.preventDefault()});
+var bs=document.querySelectorAll('[data-tor="'+t.id+'"]');
+function st(){if(!bs.length)return;bs[0].disabled=t.scrollLeft<4;bs[1].disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-4}
+bs.forEach(function(b){b.onclick=function(){var el=t.firstElementChild;var w=el?el.getBoundingClientRect().width+24:300;t.scrollBy({left:w*b.dataset.k,behavior:'smooth'})}});
+t.addEventListener('scroll',st,{passive:true});window.addEventListener('resize',st);st();
+});
+})();
+</script>
+</body>
+</html>
